@@ -1,0 +1,20 @@
+{
+  "project_id": "soul-ventures-africa",
+  "article_id": "soul-ventures-africa-t-4764708a6453",
+  "version": 1,
+  "target_url": "https://soulventuresafrica.ru/blog/pravila-vezda-v-tanzaniyu-i-na-zanzibar/",
+  "article_sha256": "c754b4641231f56aad70c991167493c86e532d89c49098973f43e9ceebb5fcdf",
+  "image_sha256": "a42813d804b4ba977319c20f5e54a5b09f259ec54e6cda90f6566125ebd4bd7c",
+  "image_path": "/assets/img/blog-viza-1.jpg",
+  "image_license": "Изображение сайта проекта; использование разрешено владельцем (2026-11-21)",
+  "planned_date": "2026-12-03",
+  "warnings": [
+    "Возможная каннибализация с https://soulventuresafrica.ru/blog/tanzaniya-i-zanzibar-chem-otlichayutsya/ (сходство 0.3)",
+    "Изменчивые сведения (F3, F4, F6, F7, F8, F9, F12, F14, F15, F17, F18, F19) проверены 2026-12-02",
+    "contradiction: Время в пути около 8,5 часа. Сезонная программа заявлена до апреля 2027 года.",
+    "unsupported_claim: Сторонние сервисы берут дополнительную плату за посредничество, и именно здесь п",
+    "unsupported_claim: Многие операторы советуют иметь две-три свободные страницы, так что лучше провер",
+    "unsupported_claim: Меры введены из-за санитарной обстановки в регионе и могут быть отменены или изм",
+    "unsupported_claim: При этом страховые и санитарные требования для острова и материка различаются, о"
+  ]
+}
